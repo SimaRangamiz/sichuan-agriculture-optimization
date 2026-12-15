@@ -1,0 +1,21 @@
+SICHUAN AGRICULTURE OPTIMIZATION
+====================================
+Solver status: Optimization terminated successfully. (HiGHS Status 7: Optimal)
+Maximum total production (tons): 20536429.193445
+Total sown area (km^2): 62934.000000
+
+Crop allocation and production:
+Grains: area=51044.069952 km^2; production=16053360.000000 tons; minimum demand=16053360.000000 tons
+Tubers: area=9250.033899 km^2; production=3872989.193445 tons; minimum demand=2833620.000000 tons
+Beans: area=2639.896149 km^2; production=610080.000000 tons; minimum demand=610080.000000 tons
+
+Validation:
+Solver optimal: PASS
+Nonnegative areas: PASS
+Land constraint: PASS
+Pesticide budget: PASS
+Fertilizer budget: PASS
+Demand constraints: PASS
+
+Source:
+Kaiquan Fan (2025), Agriculture Optimization Based on Linear Programming and Python Algorithm: Take Sichuan Province as an Example, EMITI 2025, pp. 157-161, Tables 1-4 and Sections 2-3. https://doi.org/10.5220/001432400004718

@@ -1,0 +1,7 @@
+Constraint,Limit,Used,Slack,Unit
+Pesticide budget,2320704000.0,1530610261.9199998,790093738.0800002,yuan
+Fertilizer budget,6264889200.0,4131985238.7264,2132903961.2736,yuan
+Total sown area,62934.0,62934.0,0.0,km^2
+Minimum demand - Grains,16053360.0,16053360.0,0.0,ton
+Minimum demand - Tubers,2833620.0,3872989.193444913,1039369.1934449128,ton
+Minimum demand - Beans,610080.0,610080.0,0.0,ton
